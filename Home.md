@@ -1,13 +1,13 @@
 #  文思海辉
-堆栈方法区；
-zk选leader；
-zk保证事务的一致性；
-dubbo的理解；
-了解 zk和dubbo，rpc协议；
-静态方法能访问飞静态方法么；
-重写和重载的区别；
-多线程的理解；
-Thread的start方法和run方法的区别；
-Runable和Callable的区别和用法；
-多线程如何停止一个线程；
-ThreadLocal类的用处；
+## 堆栈方法区；
+## zk选leader；
+## zk保证事务的一致性；
+## dubbo的理解；
+## 了解 zk和dubbo，rpc协议；
+## 静态方法能访问飞静态方法么；
+## 重写和重载的区别；
+## 多线程的理解；
+## Thread的start方法和run方法的区别；
+## Runable和Callable的区别和用法；
+## 多线程如何停止一个线程；
+## ThreadLocal类的用处；
