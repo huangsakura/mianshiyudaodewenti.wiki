@@ -9,5 +9,5 @@
 * 多线程的理解；
 * Thread的start方法和run方法的区别 https://www.cnblogs.com/xdxs/p/4893369.html；
 * Runable和Callable的区别和用法 https://www.cnblogs.com/zeze/p/6293104.html；
-* 多线程如何停止一个线程；
+* 多线程如何停止一个线程 https://blog.csdn.net/rainmonth/article/details/65445467；
 * ThreadLocal类的用处；
