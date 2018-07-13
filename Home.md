@@ -16,3 +16,6 @@
 * 对java多态的理解；
 * 简述HTTP协议；
 * TCP/IP UDP协议，三次握手 https://blog.csdn.net/sssnmnmjmf/article/details/68486261；
+
+# 车位飞
+* jsp和servlet的联系；
