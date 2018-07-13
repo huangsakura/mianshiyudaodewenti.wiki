@@ -1,5 +1,5 @@
 #  文思海辉 
-* 堆栈方法区；
+* 堆栈方法区 https://www.cnblogs.com/dingyingsi/p/3760730.html；
 * zk选leader；
 * zk保证事务的一致性；
 * dubbo的理解；
