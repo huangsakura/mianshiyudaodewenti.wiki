@@ -11,3 +11,7 @@
 * Runable和Callable的区别和用法 https://www.cnblogs.com/zeze/p/6293104.html；
 * 多线程如何停止一个线程 https://blog.csdn.net/rainmonth/article/details/65445467；
 * ThreadLocal类的用处；
+
+# 中移物联网
+* 对java多态的理解；
+* 简述HTTP协议
