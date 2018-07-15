@@ -20,7 +20,7 @@
 * 抽象类和借口的区别与联系 http://www.cnblogs.com/dolphin0520/p/3811437.html；
 
 # 车位飞
-* jsp和servlet的联系；
+* jsp和servlet的联系 https://blog.csdn.net/zllww123/article/details/78279743；
 * 注解的原理；
 * Reflections中的getDeclared**与get**的区别 https://blog.csdn.net/li346985170/article/details/12659111；
 * spring bean的作用域 https://blog.csdn.net/hustwht/article/details/52360895；
