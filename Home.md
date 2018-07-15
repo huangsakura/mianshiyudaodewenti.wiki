@@ -21,3 +21,4 @@
 * jsp和servlet的联系；
 * 注解的原理；
 * Reflections中的getDeclared**与get**的区别 https://blog.csdn.net/li346985170/article/details/12659111；
+* spring bean的作用域 https://blog.csdn.net/hustwht/article/details/52360895；
