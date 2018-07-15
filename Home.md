@@ -23,3 +23,6 @@
 * Reflections中的getDeclared**与get**的区别 https://blog.csdn.net/li346985170/article/details/12659111；
 * spring bean的作用域 https://blog.csdn.net/hustwht/article/details/52360895；
 * mybatis和hibernate的区别与联系 https://www.cnblogs.com/liuling608/p/7856633.html；
+
+# spring面试总结
+* http://www.cnblogs.com/wang-meng/p/5701982.html
