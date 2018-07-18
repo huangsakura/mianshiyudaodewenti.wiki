@@ -36,3 +36,4 @@
 # 中位
 * apache，tomcat和nginx服务器比较 https://yq.aliyun.com/php/1592；
 * HashSet实现原理 http://www.importnew.com/19208.html；
+* HashMap实现原理 https://www.cnblogs.com/chengxiao/p/6059914.html；
