@@ -37,3 +37,4 @@
 * apache，tomcat和nginx服务器比较 https://yq.aliyun.com/php/1592；
 * HashSet实现原理 http://www.importnew.com/19208.html；
 * HashMap实现原理 https://www.cnblogs.com/chengxiao/p/6059914.html；
+* Redis内部的数据结构 https://www.cnblogs.com/wxd0108/p/5729739.html；
