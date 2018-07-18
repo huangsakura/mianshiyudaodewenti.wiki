@@ -32,3 +32,6 @@
 * http://www.cnblogs.com/wang-meng/p/5701982.html
 * spring执行流程 https://www.cnblogs.com/wangzheand/p/6086330.html；
 * 过滤器 监听器 拦截器 https://blog.csdn.net/Jintao_Ma/article/details/52972482；
+
+# 中位
+* apache，tomcat和nginx服务器比较 https://yq.aliyun.com/php/1592；
