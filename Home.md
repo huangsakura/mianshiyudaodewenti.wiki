@@ -14,7 +14,7 @@
 
 # 中移物联网
 * 对java多态的理解 https://blog.csdn.net/jian_yun_rui/article/details/52937791；
-* 简述HTTP协议；
+* 简述HTTP协议 https://blog.csdn.net/u014556057/article/details/66477604；
 * http的请求与响应 https://www.cnblogs.com/BrokenIce/p/5911996.html；
 * TCP/IP UDP协议，三次握手 https://blog.csdn.net/sssnmnmjmf/article/details/68486261；
 * 抽象类和借口的区别与联系 http://www.cnblogs.com/dolphin0520/p/3811437.html；
