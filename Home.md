@@ -46,4 +46,4 @@
 * 常见的排序算法；
 * 常见的搜索算法；
 * java反射；
-* MySQL与Oracle的区别与联系；
+* MySQL与Oracle的区别与联系 https://www.cnblogs.com/tyhJava/p/5814322.html
