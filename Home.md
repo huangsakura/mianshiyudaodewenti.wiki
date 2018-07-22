@@ -43,7 +43,7 @@
 * 并发与并行的区别 https://zhidao.baidu.com/question/125594436.html
 
 # 重金所
-* 常见的排序算法；
+* 常见的排序算法 http://www.cnblogs.com/eniac12/p/5329396.html
 * 常见的搜索算法；
 * java反射 https://blog.csdn.net/sinat_38259539/article/details/71799078
 * MySQL与Oracle的区别与联系 https://www.cnblogs.com/tyhJava/p/5814322.html
