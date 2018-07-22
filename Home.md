@@ -13,7 +13,7 @@
 * ThreadLocal类的用处；
 
 # 中移物联网
-* 对java多态的理解；
+* 对java多态的理解 https://blog.csdn.net/jian_yun_rui/article/details/52937791；
 * 简述HTTP协议；
 * http的请求与响应 https://blog.csdn.net/chen1403876161/article/details/51546653；
 * TCP/IP UDP协议，三次握手 https://blog.csdn.net/sssnmnmjmf/article/details/68486261；
