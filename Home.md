@@ -38,3 +38,10 @@
 * HashSet实现原理 http://www.importnew.com/19208.html；
 * HashMap实现原理 https://www.cnblogs.com/chengxiao/p/6059914.html；
 * Redis内部的数据结构 https://www.cnblogs.com/wxd0108/p/5729739.html；
+
+# 众行天下
+* 并发与并行的区别；
+
+# 重金所
+* 常见的排序算法；
+* 常见的搜索算法；
