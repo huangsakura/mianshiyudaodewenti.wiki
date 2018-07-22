@@ -40,7 +40,7 @@
 * Redis内部的数据结构 https://www.cnblogs.com/wxd0108/p/5729739.html
 
 # 众行天下
-* 并发与并行的区别；
+* 并发与并行的区别 https://zhidao.baidu.com/question/125594436.html
 
 # 重金所
 * 常见的排序算法；
