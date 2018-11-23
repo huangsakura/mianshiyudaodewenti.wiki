@@ -30,6 +30,7 @@
 
 # spring面试总结
 * http://www.cnblogs.com/wang-meng/p/5701982.html
+* spring事务 https://www.cnblogs.com/yixianyixian/p/8372832.html
 * spring执行流程 https://www.cnblogs.com/wangzheand/p/6086330.html
 * 过滤器 监听器 拦截器 https://blog.csdn.net/Jintao_Ma/article/details/52972482
 
