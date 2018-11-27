@@ -48,3 +48,7 @@
 * 常见的搜索算法；
 * java反射 https://blog.csdn.net/sinat_38259539/article/details/71799078
 * MySQL与Oracle的区别与联系 https://www.cnblogs.com/tyhJava/p/5814322.html
+
+# 紫光华智
+* mysql的索引 https://www.cnblogs.com/whgk/p/6179612.html
+* jvm的垃圾回收机制 
